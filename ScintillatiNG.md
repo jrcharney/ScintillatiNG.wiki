@@ -1,0 +1,9 @@
+**ScintillatiNG** (pronounced SIN-TIL-ATE-ING) is an Angular weather application designed to run in the browser and take advantage of the Browser Notification features in most modern browsers.
+
+There's just one problem: When you run from localhost, you can't run HTTPS.  Apparently, the browser creators seemed to forgot that it is safe to use HTTPS on localhost without needing a proper certificate.  This is what tripped up my first proposed project, LightniNG.
+
+The next mistake I made was when I was trying to develop Cloudburst. It was a text-based command-line weather notification program (which I will still develop as it might still be useful.) Unfortunately, production demands for it having to be written in Angular (not Express) and other requirements like a database backened messed that up.
+
+The third mistake: Blitz. Apparently, Cloudburst need to have certain `@types` packages...and `node-geocoder` wasn't going to work because the didn't get rid of the `request` package which for some reason was making calls to AWS. Expect an `node-geocoder` replacement when this project (ScintillatiNG) is over!  It will likely be added later.
+
+That brings us to ScintillatiNG, which is built on [imaginalis](https://github.com/imaginalis)'s very useful [Angular 10 with Leaflet Map](https://blog.mestwin.net/angular-8-with-leaflet-map-geocoding-using-nominatim-api/) tutorial and hopefully something else that uses PostgreSQL that I can merge it with. (I'm open to ideas here.)  I was thinking of either using Sequelize or TypeORM so as long as Postgres was the database since there were some GIS featueres that I added to it.
