@@ -1,6 +1,6 @@
 # Welcome to the ScintillatiNG wiki!
 
-This page will provide information on the development of this project and possibly any future [Angular](Angular) projects needing [GIS](GIS).
+This page will provide information on the development of [this project](ScintillatiNG) and possibly any future [Angular](Angular) projects needing [GIS](GIS).
 
 The crown jewels of an GIS project require:
 
